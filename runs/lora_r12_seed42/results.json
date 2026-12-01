@@ -1,0 +1,43 @@
+{
+  "run": "lora_r12_seed42",
+  "mode": "lora",
+  "seed": 42,
+  "rank": 12,
+  "trainable_params": 444675,
+  "total_params": 109929222,
+  "test_accuracy": 0.8676716917922948,
+  "test_macro_f1": 0.8290850639324342,
+  "per_class": {
+    "positive": {
+      "precision": 0.8259911894273128,
+      "recall": 0.7894736842105263,
+      "f1-score": 0.8073196986006459,
+      "support": 475.0
+    },
+    "negative": {
+      "precision": 0.7270408163265306,
+      "recall": 0.8213256484149856,
+      "f1-score": 0.7713125845737483,
+      "support": 347.0
+    },
+    "neutral": {
+      "precision": 0.9156939040207522,
+      "recall": 0.9016602809706258,
+      "f1-score": 0.9086229086229086,
+      "support": 1566.0
+    },
+    "accuracy": 0.8676716917922948,
+    "macro avg": {
+      "precision": 0.8229086365915319,
+      "recall": 0.8374865378653792,
+      "f1-score": 0.8290850639324342,
+      "support": 2388.0
+    },
+    "weighted avg": {
+      "precision": 0.8704378693215149,
+      "recall": 0.8676716917922948,
+      "f1-score": 0.868520016158238,
+      "support": 2388.0
+    }
+  }
+}

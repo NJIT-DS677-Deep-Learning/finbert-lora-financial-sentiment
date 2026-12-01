@@ -1,0 +1,47 @@
+{
+  "run": "full_seed43",
+  "mode": "full",
+  "seed": 43,
+  "learning_rate": 2e-05,
+  "epochs": 5,
+  "trainable_params": 109484547,
+  "total_params": 109484547,
+  "trainable_pct": 100.0,
+  "train_seconds": 79.8,
+  "peak_gpu_gb": 2.45,
+  "test_accuracy": 0.8923785594639866,
+  "test_macro_f1": 0.8608435798620935,
+  "per_class": {
+    "positive": {
+      "precision": 0.8562231759656652,
+      "recall": 0.84,
+      "f1-score": 0.8480340063761955,
+      "support": 475.0
+    },
+    "negative": {
+      "precision": 0.7771883289124668,
+      "recall": 0.8443804034582133,
+      "f1-score": 0.8093922651933702,
+      "support": 347.0
+    },
+    "neutral": {
+      "precision": 0.9313915857605178,
+      "recall": 0.9189016602809706,
+      "f1-score": 0.9251044680167149,
+      "support": 1566.0
+    },
+    "accuracy": 0.8923785594639866,
+    "macro avg": {
+      "precision": 0.8549343635462167,
+      "recall": 0.8677606879130613,
+      "f1-score": 0.8608435798620935,
+      "support": 2388.0
+    },
+    "weighted avg": {
+      "precision": 0.8940324882819464,
+      "recall": 0.8923785594639866,
+      "f1-score": 0.892960161626871,
+      "support": 2388.0
+    }
+  }
+}
