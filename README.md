@@ -22,10 +22,10 @@ We claim that parameter-efficient fine-tuning using LoRA can improve FinBERT's f
 | # | Setup | Status |
 |---|---|---|
 | 1 | FinBERT zero-shot (baseline) | ✅ Done |
-| 2 | FinBERT full fine-tuning | ⏳ Planned |
-| 3 | FinBERT + LoRA, rank 4 | ✅ Done |
-| 4 | FinBERT + LoRA, rank 8 | ✅ Done |
-| 5 | FinBERT + LoRA, rank 12 | ✅ Done |
+| 2 | FinBERT + LoRA, rank 4 | ✅ Done |
+| 3 | FinBERT + LoRA, rank 8 | ✅ Done |
+| 4 | FinBERT + LoRA, rank 12 | ✅ Done |
+| 5 | FinBERT full fine-tuning | ⏳ Planned |
 | — | AdaLoRA (optional) | Optional |
 
 ## Evaluation Metrics
