@@ -19,14 +19,13 @@ We claim that parameter-efficient fine-tuning using LoRA can improve FinBERT's f
 
 ## Experimental Setups
 
-| # | Setup | Status |
-|---|---|---|
-| 1 | FinBERT zero-shot (baseline) | ✅ Done |
-| 2 | FinBERT + LoRA, rank 4 | ✅ Done |
-| 3 | FinBERT + LoRA, rank 8 | ✅ Done |
-| 4 | FinBERT + LoRA, rank 12 | ✅ Done |
-| 5 | FinBERT full fine-tuning | ⏳ Planned |
-| — | AdaLoRA (optional) | Optional |
+1. **FinBERT zero-shot (baseline):** the original FinBERT, evaluated without additional training.
+2. **FinBERT full fine-tuning:** all parameters updated on the Twitter training set.
+3. **FinBERT + LoRA, rank 4**
+4. **FinBERT + LoRA, rank 8**
+5. **FinBERT + LoRA, rank 12**
+
+All setups are evaluated on the Twitter test set and on external financial sentiment datasets. **Optional:** AdaLoRA, an adaptive version of LoRA that allocates its parameter budget across layers.
 
 ## Evaluation Metrics
 
@@ -36,23 +35,37 @@ We claim that parameter-efficient fine-tuning using LoRA can improve FinBERT's f
 - Training time and computational requirements.
 - Performance on external financial sentiment datasets.
 
-## Results So Far
+## Results on the Twitter Dataset
 
-All results are on the held-out Twitter test set (2,388 tweets). LoRA results are the mean ± standard deviation over 3 random seeds (42, 43, 44).
+All results are on the held-out Twitter test set (2,388 tweets). Trained setups show the mean ± standard deviation over 3 random seeds (42, 43, 44).
 
-| Setup | Trainable params | % of model | Macro-F1 | Accuracy | Gain over baseline |
-|---|---|---|---|---|---|
-| FinBERT zero-shot | 0 | 0% | 0.668 | 0.725 | — |
-| LoRA rank 4 | 149,763 | 0.14% | 0.806 ± 0.006 | 0.853 | +13.8 pts |
-| LoRA rank 8 | 297,219 | 0.27% | 0.818 ± 0.002 | 0.860 | +15.0 pts |
-| LoRA rank 12 | 444,675 | 0.40% | 0.825 ± 0.008 | 0.868 | +15.7 pts |
+| Setup | Trainable params | % of model | Macro-F1 | Accuracy | Gain over zero-shot | Share of full fine-tuning's gain |
+|---|---|---|---|---|---|---|
+| FinBERT zero-shot | 0 | 0% | 0.668 | 0.725 | — | — |
+| LoRA rank 4 | 149,763 | 0.14% | 0.806 ± 0.006 | 0.853 | +13.8 pts | 75% |
+| LoRA rank 8 | 297,219 | 0.27% | 0.818 ± 0.002 | 0.860 | +15.0 pts | 81% |
+| LoRA rank 12 | 444,675 | 0.40% | 0.825 ± 0.008 | 0.868 | +15.7 pts | 85% |
+| Full fine-tuning | 109,484,547 | 100% | 0.853 ± 0.007 | 0.885 | +18.5 pts | 100% |
+
+**Training cost per run** (NVIDIA RTX 3080, 5 epochs):
+
+| | LoRA | Full fine-tuning |
+|---|---|---|
+| Training time | ~55 s | ~77 s |
+| GPU memory (`nvidia-smi`, training process) | ~1.7 GB | ~3.0 GB |
+| Saved weights | a few MB (adapter) | ~440 MB (full model) |
 
 **Key findings:**
 
-- **LoRA substantially improves FinBERT on tweets.** All ranks gain about 14 to 16 macro-F1 points while training under 0.5% of the parameters.
-- **Training is cheap.** Each run takes under a minute on an RTX 3080 and uses about 1.7 GB of GPU memory.
-- **Higher rank helps, with diminishing returns.** Rank 4 to 8 adds 1.2 points; rank 8 to 12 adds 0.7. The rank 8 vs. 12 difference is within seed-to-seed variation, so it is not conclusive.
+- **LoRA substantially improves FinBERT on tweets.** All ranks gain 14 to 16 macro-F1 points over zero-shot FinBERT.
+- **LoRA trains 246 to 731 times fewer parameters than full fine-tuning** and still recovers 75 to 85% of full fine-tuning's improvement.
+- **Full fine-tuning scores highest,** about 2.8 points above the best LoRA rank, but at the cost of training all 109 million parameters, using more memory and time, and saving a full model copy per task.
+- **Full fine-tuning overfits.** By epoch 5 its training loss drops to about 0.05 while validation loss rises; keeping the best validation epoch protects the final score. LoRA showed no such sign.
+- **Higher LoRA rank helps, with diminishing returns.** Rank 4 to 8 adds 1.2 points; rank 8 to 12 adds 0.7, which is within seed-to-seed variation.
 - **The zero-shot baseline matches published work.** The Instruct-FinGPT paper ([Zhang et al., 2023](https://arxiv.org/abs/2306.12659)) reports FinBERT at 0.725 accuracy and 0.668 F1 on the same test set, which supports our pipeline and label mapping.
+- **Cost savings are modest here because FinBERT is small** (110M parameters); LoRA's time and memory advantage grows with larger models.
+
+These results support the claim on the Twitter dataset.
 
 ### Screenshots
 
@@ -72,13 +85,25 @@ All results are on the held-out Twitter test set (2,388 tweets). LoRA results ar
 
 ![LoRA rank 12 trainable parameters](screenshots/08_lora_r8_seed44_results_r12_trainable_params.png)
 
-**GPU memory during LoRA training (about 1.7 GB of 10 GB):**
+**Summary after the LoRA runs (zero-shot baseline and all LoRA ranks):**
+
+![Summary after the LoRA runs](screenshots/09_lora_results_summary.png)
+
+**Full fine-tuning (seed 42): 100% of parameters trained, results, training time, and peak memory:**
+
+![Full fine-tuning results](screenshots/11_full_ft_seed42_results.png)
+
+**GPU memory during LoRA training (~1.7 GB):**
 
 ![GPU memory during LoRA training](screenshots/03_lora_gpu_memory_nvidia_smi.png)
 
-**Summary of all runs:**
+**GPU memory during full fine-tuning (~3.0 GB for the training process; the second process listed is unrelated):**
 
-![Summary of all runs](screenshots/09_lora_results_summary.png)
+![GPU memory during full fine-tuning](screenshots/10_full_ft_gpu_memory_nvidia_smi.png)
+
+**Final summary of all runs (adds full fine-tuning):**
+
+![Summary of all runs](screenshots/12_all_results_summary.png)
 
 ## How to Run
 
@@ -90,16 +115,20 @@ python train_lora.py --mode baseline
 
 # LoRA, all ranks and seeds
 for r in 4 8 12; do for s in 42 43 44; do python train_lora.py --mode lora --rank $r --seed $s; done; done
+
+# Full fine-tuning, all seeds
+for s in 42 43 44; do python full_fine_tuning.py --seed $s; done
 ```
 
-Each run saves its metrics to `runs/<run_name>/results.json`. LoRA runs also save the adapter weights in `runs/<run_name>/adapter`.
+Each run saves its metrics to `runs/<run_name>/results.json`. LoRA runs save adapter weights in `runs/<run_name>/adapter`; full fine-tuning runs save the model in `runs/<run_name>/model`.
 
 **Setup details:**
 
-- **Splits:** 90% / 10% of the official train split for training (8,588) and validation (955); the official validation split (2,388) is the untouched test set. The split is identical across runs.
+- **Splits:** 90% / 10% of the official train split for training (8,588) and validation (955); the official validation split (2,388) is the untouched test set. The split is identical across all runs.
 - **Labels:** Bearish → negative, Bullish → positive, Neutral → neutral, mapped to FinBERT's own label IDs so its existing classifier head is reused.
-- **LoRA:** applied to the attention query and value layers, alpha = 2 × rank, dropout 0.1; the classifier head is also trained.
-- **Training:** 5 epochs, learning rate 2e-4, batch size 32, max length 128, mixed precision; the epoch with the best validation macro-F1 is kept.
+- **LoRA:** applied to the attention query and value layers, alpha = 2 × rank, dropout 0.1; the classifier head is also trained. Learning rate 2e-4.
+- **Full fine-tuning:** all parameters updated. Learning rate 2e-5.
+- **Both:** 5 epochs, batch size 32, max length 128, mixed precision; the epoch with the best validation macro-F1 is kept.
 - **Hardware:** NVIDIA GeForce RTX 3080 (10 GB).
 
 ## Technologies
@@ -111,7 +140,3 @@ Python, PyTorch, Hugging Face Transformers, Hugging Face PEFT (LoRA), Scikit-lea
 - Ariana Daka
 - Paridhi Bhardwaj
 - Sahaj Singh
-
-## Project Status
-
-In progress. Zero-shot and LoRA (ranks 4, 8, 12) experiments are complete. Next: full fine-tuning, evaluation on external financial sentiment datasets, and optionally AdaLoRA.
