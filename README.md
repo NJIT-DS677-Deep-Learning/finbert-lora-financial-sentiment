@@ -131,6 +131,27 @@ Each run saves its metrics to `runs/<run_name>/results.json`. LoRA runs save ada
 - **Both:** 5 epochs, batch size 32, max length 128, mixed precision; the epoch with the best validation macro-F1 is kept.
 - **Hardware:** NVIDIA GeForce RTX 3080 (10 GB).
 
+## Trained Models
+
+- **LoRA adapters:** included in this repo, in `runs/lora_r<rank>_seed<seed>/adapter/` (0.6 to 1.8 MB each). Each adapter also includes the trained classifier head.
+- **Full fine-tuning models:** not included, since each is about 419 MB, over GitHub's file size limit.
+- **Results:** every run's metrics are in `runs/<run_name>/results.json`.
+
+To load a LoRA adapter for evaluation on another dataset:
+
+```python
+from transformers import AutoModelForSequenceClassification, AutoTokenizer
+from peft import PeftModel
+
+tokenizer = AutoTokenizer.from_pretrained("ProsusAI/finbert")
+base = AutoModelForSequenceClassification.from_pretrained("ProsusAI/finbert")
+model = PeftModel.from_pretrained(base, "runs/lora_r8_seed42/adapter")
+model.eval()
+
+# Label ids follow FinBERT's own scheme: 0 = positive, 1 = negative, 2 = neutral.
+# Map the external dataset's labels to these ids before scoring.
+```
+
 ## Technologies
 
 Python, PyTorch, Hugging Face Transformers, Hugging Face PEFT (LoRA), Scikit-learn, Pandas, Google Colab, NJIT Wulver HPC.
