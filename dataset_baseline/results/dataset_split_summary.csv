@@ -1,0 +1,4 @@
+Split,Total Samples,Bearish,Bullish,Neutral,Missing Values,Duplicate Rows
+train,8588,1306,1726,5556,0,0
+validation,955,136,197,622,0,0
+test,2388,347,475,1566,0,0

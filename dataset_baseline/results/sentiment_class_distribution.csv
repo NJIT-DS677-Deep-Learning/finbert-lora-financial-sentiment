@@ -1,0 +1,4 @@
+sentiment,Training Count,Training Percentage,Validation Count,Validation Percentage
+Bearish,1442,15.11,347,14.53
+Bullish,1923,20.15,475,19.89
+Neutral,6178,64.74,1566,65.58
