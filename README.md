@@ -133,48 +133,23 @@ Each run saves its metrics to `runs/<run_name>/results.json`. LoRA runs save ada
 
 ## Trained Models
 
-| Model | Where | Size |
-|---|---|---|
-| Zero-shot FinBERT | [ProsusAI/finbert](https://huggingface.co/ProsusAI/finbert) on Hugging Face | ~440 MB |
-| LoRA adapters (ranks 4, 8, 12; seeds 42, 43, 44) | This repo, in `runs/lora_r<rank>_seed<seed>/adapter/` | 0.6 to 1.8 MB each |
-| Full fine-tuning, seed 42 | [ari-daka/finbert-full-ft-seed42](https://huggingface.co/ari-daka/finbert-full-ft-seed42) on Hugging Face | ~419 MB |
-| Full fine-tuning, seed 43 | [ari-daka/finbert-full-ft-seed43](https://huggingface.co/ari-daka/finbert-full-ft-seed43) on Hugging Face | ~419 MB |
-| Full fine-tuning, seed 44 | [ari-daka/finbert-full-ft-seed44](https://huggingface.co/ari-daka/finbert-full-ft-seed44) on Hugging Face | ~419 MB |
+- **LoRA adapters:** included in this repo, in `runs/lora_r<rank>_seed<seed>/adapter/` (0.6 to 1.8 MB each). Each adapter also includes the trained classifier head.
+- **Full fine-tuning models:** not included, since each is about 419 MB, over GitHub's file size limit.
+- **Results:** every run's metrics are in `runs/<run_name>/results.json`.
 
-Each LoRA adapter also includes its trained classifier head. Every run's metrics are in `runs/<run_name>/results.json`.
-
-**Label ids for all models follow FinBERT's own scheme: 0 = positive, 1 = negative, 2 = neutral.** Map any external dataset's labels to these ids before scoring, so results stay comparable.
-
-### Loading the models
+To load a LoRA adapter for evaluation on another dataset:
 
 ```python
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 from peft import PeftModel
 
-tokenizer = AutoTokenizer.from_pretrained("ProsusAI/finbert")  # same tokenizer for all models
-
-# Zero-shot FinBERT
-zero_shot = AutoModelForSequenceClassification.from_pretrained("ProsusAI/finbert")
-
-# LoRA adapter (run from the repo folder; pick any rank and seed)
+tokenizer = AutoTokenizer.from_pretrained("ProsusAI/finbert")
 base = AutoModelForSequenceClassification.from_pretrained("ProsusAI/finbert")
-lora = PeftModel.from_pretrained(base, "runs/lora_r8_seed42/adapter")
+model = PeftModel.from_pretrained(base, "runs/lora_r8_seed42/adapter")
+model.eval()
 
-# Full fine-tuning (downloads from Hugging Face; pick seed 42, 43, or 44)
-full = AutoModelForSequenceClassification.from_pretrained("ari-daka/finbert-full-ft-seed42")
-
-for m in (zero_shot, lora, full):
-    m.eval()
-```
-
-### How the full fine-tuning models were uploaded
-
-The full fine-tuning models are too large for GitHub (over the 100 MB file limit), so they were uploaded to the Hugging Face Hub from the training server with `upload_full_models.py`:
-
-```bash
-hf auth login                   # paste a Hugging Face access token with Write permission
-python upload_full_models.py    # uploads runs/full_seed{42,43,44}/model as public model repos
-hf auth logout
+# Label ids follow FinBERT's own scheme: 0 = positive, 1 = negative, 2 = neutral.
+# Map the external dataset's labels to these ids before scoring.
 ```
 
 ## Technologies
