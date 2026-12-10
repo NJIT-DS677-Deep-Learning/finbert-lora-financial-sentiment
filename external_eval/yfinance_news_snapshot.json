@@ -1,0 +1,1210 @@
+{
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "TSLA",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "JPM",
+    "GS",
+    "BAC",
+    "SPY",
+    "QQQ",
+    "AMD",
+    "NFLX",
+    "BA",
+    "DIS",
+    "XOM",
+    "WMT",
+    "INTC",
+    "PLTR"
+  ],
+  "count": 169,
+  "articles": [
+    {
+      "ticker": "AAPL",
+      "id": "ef03e095-9984-4ed5-bb1c-02184bb2351a",
+      "pubDate": "2026-12-07T14:46:29Z",
+      "title": "Apple is considering an App Store for AI agents: Report",
+      "summary": "Apple is weighing another way to profit from AI without having to lead the field with an App Store for AI agents."
+    },
+    {
+      "ticker": "AAPL",
+      "id": "a8bd1137-319b-460c-88fe-bc9b8714ca10",
+      "pubDate": "2026-12-07T12:22:50Z",
+      "title": "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.",
+      "summary": "Apple as the safehaven trade."
+    },
+    {
+      "ticker": "AAPL",
+      "id": "98fc0d82-0eea-43a1-b4d8-802927ab9848",
+      "pubDate": "2026-12-07T11:00:00Z",
+      "title": "Why John Morgan spends $700M a year on advertising his law firm",
+      "summary": "He's the face on every billboard, and now he spends more than $700 million a year on ads, second only to Apple in billboard buys. Morgan &amp; Morgan founder John Morgan sits down with Yahoo Finance Executive Editor Brian Sozzi to tell the story of how a $100,000 bank loan and a brother's injury turned into 7,000 employees, 1,200 lawyers, and $40 billion in recoveries."
+    },
+    {
+      "ticker": "AAPL",
+      "id": "f36ce493-3d90-3b22-a5dd-3fd38b8f0d82",
+      "pubDate": "2026-12-07T21:24:00Z",
+      "title": "Apple Stock Is Expensive. Don\u2019t Sell It.",
+      "summary": "Apple stock is trading at 36 times earnings expected over the next 12 months. Does that mean it should be treated like a consumer staple?"
+    },
+    {
+      "ticker": "AAPL",
+      "id": "b6186b61-33a3-3696-8e58-2ca4c7a21cf3",
+      "pubDate": "2026-12-07T20:38:18Z",
+      "title": "iPhone owners can claim a piece of Apple\u2019s $250 million Siri settlement\u2014and the fewer people who file by Dec. 21, the more everyone gets",
+      "summary": "Class lawyers estimated last month that claimants will likely get at least $61 per iPhone if filings don\u2019t jump sharply, but no checks will go out before 2027."
+    },
+    {
+      "ticker": "AAPL",
+      "id": "53d8b8d9-7a7f-37c2-b06c-7cf71848dd80",
+      "pubDate": "2026-12-07T20:19:07Z",
+      "title": "Brave Sues Google Over Alleged Antitrust Violations",
+      "summary": "\"Google's monopolistic conduct impeded Brave's ability to scale its general search services and expand,\" Brave alleges."
+    },
+    {
+      "ticker": "AAPL",
+      "id": "b215d337-a985-3445-adf8-edc297192bdc",
+      "pubDate": "2026-12-07T19:43:00Z",
+      "title": "How to Invest Like Warren Buffett: 5 Timeless Lessons",
+      "summary": "The Oracle of Omaha's investing wisdom offers valuable lessons for every investor."
+    },
+    {
+      "ticker": "AAPL",
+      "id": "f26ecaad-4ac2-3a60-b0be-c1485be1a49c",
+      "pubDate": "2026-12-07T19:31:20Z",
+      "title": "Nvidia and Tesla Pain Is the Rest of Mag 7\u2019s Gain",
+      "summary": "Nvidia's latest turmoil and Tesla\u2019s shelved merger with SpaceX had Wall Street turning to their Mag 7 peers."
+    },
+    {
+      "ticker": "AAPL",
+      "id": "64acaaa2-0ed5-43b0-8bfd-e95aa4d99a16",
+      "pubDate": "2026-12-07T19:27:57Z",
+      "title": "One of America's biggest billboard buyers has plans to spend $700 million on ads next year",
+      "summary": "Morgan & Morgan commercials and billboards are everywhere, and the law firm behind them is preparing to spend an almost incomprehensible amount of money to keep it that way."
+    },
+    {
+      "ticker": "AAPL",
+      "id": "644bd78c-cccf-3988-b3c7-1eab6df576b9",
+      "pubDate": "2026-12-07T19:10:49Z",
+      "title": "Apple Stocks Rise 1.25% as Evercore ISI Brands It a Super Staple",
+      "summary": "Evercore ISI keeps Outperform and a $380 target, arguing Apple's steady growth and cash returns rival consumer staples."
+    },
+    {
+      "ticker": "MSFT",
+      "id": "275803c2-5819-4ee7-9374-2f4a8da7ee4d",
+      "pubDate": "2026-12-07T22:22:10Z",
+      "title": "Wall Street is sorting the AI trade by who can pay for it",
+      "summary": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's bonds were yielding around 18% versus 5% for Treasuries, and the company chose to dilute shareholders with a $3 billion stock sale instead."
+    },
+    {
+      "ticker": "MSFT",
+      "id": "e858922f-41ff-4c6d-ad95-9332a61a5d78",
+      "pubDate": "2026-12-07T15:23:50Z",
+      "title": "Why OpenAI's growth rate is becoming Microsoft's problem",
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi examines how OpenAI's (OPAI.PVT) revenue slowdown is weighing on Microsoft (MSFT) stock, highlighting the tech giant's exposure to OpenAI through its roughly 24% ownership stake."
+    },
+    {
+      "ticker": "MSFT",
+      "id": "b2b31937-46d4-4104-9bb0-0559c6f20fb5",
+      "pubDate": "2026-12-07T15:11:51Z",
+      "title": "Tesla-SpaceX merger off, more issues for Nvidia, OpenAI slowdown hurts Microsoft",
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi breaks down the biggest stories of the market trading day, including the merger between Tesla (TSLA) and SpaceX (SPCX)  that is no longer on the table, according to recently released security filings. Plus, Sozzi's hot takes on Nvidia  (NVDA) and the company's current problems, besides the Jensen Huang scandal. \n\nBrian Sozzi also goes 1-on-1 with Cerence AI CEO Brian Krzanich on the US government taking a 10% stake in Intel (INTC)."
+    },
+    {
+      "ticker": "MSFT",
+      "id": "13baed3a-3e05-45df-ba30-d989dc38659d",
+      "pubDate": "2026-12-07T10:52:51Z",
+      "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
+      "summary": "MSFT shares weaken in large because of OpenAI."
+    },
+    {
+      "ticker": "MSFT",
+      "id": "fa89d620-d64a-3526-8263-571a83754d53",
+      "pubDate": "2026-12-08T00:17:14Z",
+      "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014  NVDA, TSLA, SPCX, MSFT In Focus",
+      "summary": "Tesla called off merger talks with SpaceX."
+    },
+    {
+      "ticker": "MSFT",
+      "id": "50b258bb-ce70-3b9a-83e1-ca29443b40e1",
+      "pubDate": "2026-12-07T23:35:25Z",
+      "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+      "summary": "Key TakeawaysBloomberg Intelligence now expects neoclouds such as CoreWeave and Nebius to spend $515 billion less through 2030 than it forecast before. That\u2019s bad news for Nvidia, since analysts expect its revenue to reach $727 billion in fiscal 2028."
+    },
+    {
+      "ticker": "MSFT",
+      "id": "f5e7ef5f-9fb1-3b17-bdb5-43d03cdd5e42",
+      "pubDate": "2026-12-07T22:41:32Z",
+      "title": "Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?",
+      "summary": "Accenture serves about 75% of the Fortune Global 100, while Microsoft turned roughly 41.2% of its sales into net income. These stocks are two very different ways to profit from AI spending."
+    },
+    {
+      "ticker": "MSFT",
+      "id": "50423127-c84a-39ab-9b0a-b247abb08c9e",
+      "pubDate": "2026-12-07T22:26:29Z",
+      "title": "Claude Swapped Microsoft for Zeta Global (ZETA) and It Worked",
+      "summary": "We recently published Claude Stock Portfolio: 10 Stock Picks and Performance Six Months Later, and Zeta Global Holdings Corp. (NYSE:ZETA) ranked 6th on that list. Asking a chatbot what to buy has stopped being a novelty. In a survey of United States retail investors published this year by Investing.com, 62% said they already use AI [\u2026]"
+    },
+    {
+      "ticker": "MSFT",
+      "id": "294395c1-d9f2-40a1-9412-27d4878b924a",
+      "pubDate": "2026-12-07T21:38:21Z",
+      "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
+      "summary": "CoreWeave (CRWV), Oracle (ORCL), Nebius (NBIS), and IREN (IREN) stocks are selling off on Monday as the AI build-out enters a more expensive \u2014 and selective \u2014 phase. Deirdre Bosa takes a closer look."
+    },
+    {
+      "ticker": "MSFT",
+      "id": "5ee397dc-a660-3df8-be31-042dd5b4c840",
+      "pubDate": "2026-12-07T21:35:25Z",
+      "title": "International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?",
+      "summary": "Two AI-focused enterprise software names with very different balance sheets and profit margins, and the valuation gap may matter more than the headlines suggest."
+    },
+    {
+      "ticker": "NVDA",
+      "id": "1e5951de-5864-4c88-83fa-5705e40206b1",
+      "pubDate": "2026-12-07T21:40:54Z",
+      "title": "What Vance's call for stronger export controls could mean for open source AI",
+      "summary": "US Vice President JD Vance has called on Congress to establish stronger export controls around AI semiconductor chips in response to Nvidia (NVDA) CEO Jensen Huang's series of testimonies last week.\n\nIn the Loop Host Ejaaz Ahamadeen sits down with Deirdre Bosa to discuss what this signals about possible shifting tides in how the government views AI development."
+    },
+    {
+      "ticker": "NVDA",
+      "id": "e29ca8f6-c578-4aed-ab83-c22173e2b49e",
+      "pubDate": "2026-12-07T21:29:15Z",
+      "title": "Why Cerebras is partnering with Nvidia",
+      "summary": "Cerebras (CBRS) CEO Andrew Feldman joins Deirdre Bosa Live to discuss why they are partnering with Nvidia (NVDA) and AMD (AMD)."
+    },
+    {
+      "ticker": "NVDA",
+      "id": "b91f6005-11a9-48c4-a60f-e57d55445415",
+      "pubDate": "2026-12-07T21:13:22Z",
+      "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower",
+      "summary": "Nvidia stock faced additional headwinds on Monday."
+    },
+    {
+      "ticker": "NVDA",
+      "id": "5f7cee68-c161-44c7-887f-93e9fa7626aa",
+      "pubDate": "2026-12-07T18:45:59Z",
+      "title": "Where investors should be looking for opportunity beyond AI",
+      "summary": "Host and Founders ETFs Portfolio Manager Michael Monaghan and his panel of experts weigh in on investing opportunities beyond AI.Today's panel includes Mario Tufano, CS McKee Senior Portfolio Manager; Erin Gibbs, Slatestone Wealth Chief Equity Strategist; Paisley Nardini, Tema ETFs Chief Investment Strategist; and Yahoo Finance's Julie Hyman."
+    },
+    {
+      "ticker": "NVDA",
+      "id": "5c9b1720-4359-4cbe-95ed-bd750a961dcb",
+      "pubDate": "2026-12-07T17:56:47Z",
+      "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms",
+      "summary": "Nvidia's stock has erased its comeback rally as bettors price a real chance Huang leaves again."
+    },
+    {
+      "ticker": "NVDA",
+      "id": "f9c08bc0-cc27-4a01-94af-2397a000cb31",
+      "pubDate": "2026-12-07T18:37:45Z",
+      "title": "23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead",
+      "summary": "The Market Hang Host and Founders ETFs Portfolio Manager Michael Monaghan and his panel of experts weigh in on stock trading extending to 23 hours a day and whether it's a precursor to AI agent trading. Plus, the panel discusses whether the deal is off the table for good or if the door remains open to a future merger between Elon Musk's two companies, Tesla (TSLA) and SpaceX (SPCX). \n\nToday's Market Hang features Yahoo Finance's Julie Hyman, CS McKee Senior Portfolio Manager Mario Tufano, Slatestone Wealth Chief Equity Strategist Erin Gibbs, and Tema ETFs Chief Investment Strategist Paisley Nardini."
+    },
+    {
+      "ticker": "NVDA",
+      "id": "d0fe7a1a-e650-42dd-85e5-2738d1cce711",
+      "pubDate": "2026-12-07T18:35:48Z",
+      "title": "Should investors expect Nvidia stock to suffer further?",
+      "summary": "Michael Monaghan and his expert panel examine investor sentiment surrounding Nvidia (NVDA) and whether there's too much overhang on the stock associated with CEO Jensen Huang's recent scandals and Congressional testimonies.\n\nToday's Market Hang panel consists of Yahoo Finance's Julie Hyman, CS McKee senior portfolio manager Mario Tufano, Slatestone Wealth chief equity strategist Erin Gibbs, and  Tema ETFs chief investment strategist Paisley Nardini."
+    },
+    {
+      "ticker": "NVDA",
+      "id": "b9bd5fcc-339e-3a68-906d-13d5c0c404aa",
+      "pubDate": "2026-12-08T00:38:02Z",
+      "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
+      "summary": "The chip giant's stock is cheaper than when I called it a buy last month, and I like it less."
+    },
+    {
+      "ticker": "TSLA",
+      "id": "8110f52d-bb2e-4770-837f-878ef9c560dc",
+      "pubDate": "2026-12-07T21:38:53Z",
+      "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
+      "summary": "Tesla's stock suffered its biggest one-day wipeout as SpaceX merger talks fell apart."
+    },
+    {
+      "ticker": "TSLA",
+      "id": "564e9b5b-2423-46fc-b8dc-b16a26b45243",
+      "pubDate": "2026-12-07T19:10:42Z",
+      "title": "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality",
+      "summary": "Tesla said its merger talks with SpaceX \u00a0are off, citing an inability to agree on terms, including valuation."
+    },
+    {
+      "ticker": "TSLA",
+      "id": "c18f3c54-d8c8-4273-b2cb-2563b2fc530a",
+      "pubDate": "2026-12-07T18:12:01Z",
+      "title": "Is the SpaceX, Tesla merger dead forever?",
+      "summary": "Tesla (TSLA) and SpaceX (SPCX) end merger talks according to securities filings released Monday morning. The Market Hang panel discusses whether the deal is off the table for good or if the door remains open to a future merger between Elon Musk's two companies.\n\n Today's Market Hang is hosted by Founders ETFs Portfolio Manager Michael Monaghan and features Yahoo Finance's Julie Hyman, CS McKee Senior Portfolio Manager Mario Tufano, Slatestone Wealth Chief Equity Strategist Erin Gibbs, and Tema ETFs Chief Investment Strategist Paisley Nardini."
+    },
+    {
+      "ticker": "TSLA",
+      "id": "9404f7d6-82bd-42f8-a429-b0c6783f511b",
+      "pubDate": "2026-12-07T13:34:47Z",
+      "title": "Tesla drops 10% as SpaceX merger talks collapse: Winners and losers",
+      "summary": "Wall Street had two very different reactions to the end of Elon Musk's biggest merger pitch, with Tesla stock plunging in disappointment on the news."
+    },
+    {
+      "ticker": "TSLA",
+      "id": "18a0c40b-f7ed-47ad-99f0-3c312ce6eeac",
+      "pubDate": "2026-12-07T15:40:46Z",
+      "title": "Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks",
+      "summary": "The anticipated merger between Tesla (TSLA) and SpaceX (SPCX) is no longer on the table for the time being.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look."
+    },
+    {
+      "ticker": "TSLA",
+      "id": "e6214429-ba00-41d4-8072-e18d4144a9e6",
+      "pubDate": "2026-12-07T15:18:36Z",
+      "title": "Why Wall Street might have a celebrity CEO problem",
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at Nvidia's (NVDA) and Tesla's (TSLA) corporate governance issues."
+    },
+    {
+      "ticker": "TSLA",
+      "id": "4d3acd68-e23e-43ab-895a-73b479645c09",
+      "pubDate": "2026-12-07T15:09:02Z",
+      "title": "Ives calls Tesla-SpaceX merger termination a 'shocker' but thinks it could 'still happen'",
+      "summary": "Dan Ives thought Tesla and SpaceX would strike a deal by year-end. But he also thought it would take a price above $475 per Tesla share to get it done."
+    },
+    {
+      "ticker": "TSLA",
+      "id": "492b97a9-873e-4720-b54c-f478cf495336",
+      "pubDate": "2026-12-07T14:52:22Z",
+      "title": "Tesla ends merger talks with SpaceX, Bitcoin swings in volatile trading, Nvidia's stock slides",
+      "summary": "The 8:30 hosts Julie Hyman, Jake Conley, and Pras Submaranian break down the latest headlines of the trading day, including a merger of Tesla (TSLA) and SpaceX (SPCX) that is no longer on the table, Bitcoin (BTC-USD) prices stabilized after falling below $41,000 per token over the weekend, and Nvidia (NVDA) stock is under significant pressure due to the company's delayed quarterly SEC filing and the aftermath of CEO Jensen Huang's congressional hearing."
+    },
+    {
+      "ticker": "AMZN",
+      "id": "1f366fae-5bec-43d6-b59d-175bb71d452d",
+      "pubDate": "2026-12-07T17:01:46Z",
+      "title": "Blue Origin raises $10B at valuation north of $140B in first outside funding round",
+      "summary": "Blue Origin raised $10 billion and is now valued at more than $140 billion following its first outside funding round."
+    },
+    {
+      "ticker": "AMZN",
+      "id": "0f858d3c-9189-30aa-8a5a-558bba4a8192",
+      "pubDate": "2026-12-08T00:02:09Z",
+      "title": "Amazon favored to build UK\u2019s biggest data center in Teesside- ITV",
+      "summary": "Investing.com-- Amazon is the favorite to build the UK\u2019s biggest data center on the former Redcar Steelworks site in Teesside, North East England, ITV News reported on Monday, citing government sources."
+    },
+    {
+      "ticker": "AMZN",
+      "id": "f6de9834-a864-4127-9fd3-5b28d7a2d9ea",
+      "pubDate": "2026-12-07T22:10:59Z",
+      "title": "Ora CEO: Travel websites must be 'completely changed' for AI agents",
+      "summary": "Ora co-founder and CEO Assaf Elovic joins Yahoo Finance's Deirdre Bosa to discuss how AI agents are being adopted and how websites must rebuild to adapt, even as companies like Amazon (AMZN) resist due to ad revenue and security concerns."
+    },
+    {
+      "ticker": "AMZN",
+      "id": "ec0238db-6c07-3d74-9894-13692508a066",
+      "pubDate": "2026-12-07T21:46:24Z",
+      "title": "Amazon's Profit Got An Anthropic Boost. Its Stock Didn't.",
+      "summary": "If you own Amazon.com and hoped Anthropic's arrival on the stock market would carry your shares up with it, it hasn't so far. Anthropic has risen about 30% from its first close on Nov 19, while Amazon is down about 1% over the same stretch, closing at $254.52 on Friday, Dec 4. Where Anthropic has made a big difference is Amazon's reported profit, and that boost is a gain on paper rather than money its stores or its cloud business earned."
+    },
+    {
+      "ticker": "AMZN",
+      "id": "895525b0-585c-3683-b012-4d581d875607",
+      "pubDate": "2026-12-07T21:14:00Z",
+      "title": "Amazon\u2019s (AMZN) AI Business Could Earn More Than Wall Street Expects",
+      "summary": "Amazon (AMZN) could earn more from artificial intelligence (AI) than Wall Street expects, even from customers who never move their most sensitive work to its cloud. \u201cWith Trainium demand so strong, customers continue encouraging us to make it available outside of AWS,\u201d CEO Andy Jassy told investors on the company\u2019s Q3 earnings call, adding that Amazon intends to roll that out in late 2027. The retail and cloud giant has confirmed it is already testing Trainium systems inside third-party data cen"
+    },
+    {
+      "ticker": "AMZN",
+      "id": "6ab8fafb-e1b9-39a0-8d8e-97c0de45195d",
+      "pubDate": "2026-12-07T20:42:00Z",
+      "title": "The Advice Amazon Got During the Dot-Com Crash",
+      "summary": "When Jim Collins visited Amazon in 2001, the online bookseller had expanded into CDs, DVDs and electronics. The bestselling author recalls the advice he gave its leaders and why it still applies in the AI era."
+    },
+    {
+      "ticker": "GOOGL",
+      "id": "ddd00628-59ca-3a87-b3c3-fdab95e993be",
+      "pubDate": "2026-12-07T23:39:51Z",
+      "title": "Tesla\u2019s $29,990 Cybercab \u201cOnly Moves With a $299-a-Month Subscription,\u201d per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
+      "summary": "Key TakeawaysTesla is selling its first Cybercabs to invited buyers at $29,990, and every one needs a $299-a-month autonomy subscription to move. For buyers, that\u2019s a tough deal: the two-seater only drives inside Tesla\u2019s service areas and can\u2019t earn money as a robotaxi yet."
+    },
+    {
+      "ticker": "GOOGL",
+      "id": "8dc41eba-446d-3cfd-af21-ae26e3863edb",
+      "pubDate": "2026-12-07T22:43:07Z",
+      "title": "Waymo\u2019s Sensor Stack Is \u201can Albatross,\u201d Says Top VC Steve Jurvetson. That\u2019s a Warning for Alphabet",
+      "summary": "Key TakeawaysFuture Ventures co-founder Steve Jurvetson said on 20VC that Waymo\u2019s sensor stack is \u201can albatross,\u201d as Waymo reportedly weighs a share sale at about $140 billion. If he\u2019s right, Alphabet pays for that cost through Waymo\u2019s losses as the fleet grows."
+    },
+    {
+      "ticker": "GOOGL",
+      "id": "bf1457dd-d97a-449e-a217-ae10fdff29a8",
+      "pubDate": "2026-12-07T22:18:42Z",
+      "title": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
+      "summary": "Cisco (CSCO) CEO Chuck Robbins sits down with Deirdre Bosa to share his thoughts on the neoclouds and whether capital is a worrisome bottleneck for the AI industry."
+    },
+    {
+      "ticker": "GOOGL",
+      "id": "23b2ee28-cadd-3773-836a-3716e4ba4cb8",
+      "pubDate": "2026-12-07T22:07:58Z",
+      "title": "Chamath Palihapitiya\u2019s Biggest Lesson From Warren Buffett: Find Your Edge and Never Deviate",
+      "summary": "A private lunch with Warren Buffett left Chamath Palihapitiya with one rule he still can't shake. It explains why Berkshire sat on a record cash pile, and why copying other investors may cost you more than you think."
+    },
+    {
+      "ticker": "GOOGL",
+      "id": "e26bc7ee-2243-45e3-8997-f358c3485d28",
+      "pubDate": "2026-12-07T21:30:57Z",
+      "title": "Why the AI labs want to slow down, and what it means for you",
+      "summary": "AI has hit a fork in the road: Anthropic and OpenAI are keeping their smartest models inside the labs, and their leaders now want to pace the frontier. Host Ejaaz Ahamadeen breaks down Dario Amodei's plan to delay Anthropic's next model, Dwarkesh Patel's amendment and three futures for students, founders and everyone else."
+    },
+    {
+      "ticker": "META",
+      "id": "6b45251c-38b6-348b-b78a-9da4fe49556a",
+      "pubDate": "2026-12-07T22:32:13Z",
+      "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
+      "summary": "The Nasdaq fell nearly 1.5% as Nvidia's mounting governance controversy and Anthropic's AI slowdown warnings intensified pressure on technology stocks."
+    },
+    {
+      "ticker": "META",
+      "id": "3725b43e-18b5-3244-a558-1a621f071337",
+      "pubDate": "2026-12-07T22:12:51Z",
+      "title": "Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams",
+      "summary": "\"Under Section 230, Meta is not responsible for the fraudulent statements of others,\" Meta argues in papers filed late last week with the Ninth Circuit Court of Appeals."
+    },
+    {
+      "ticker": "META",
+      "id": "090cd144-8c47-3db5-9ba5-d9ee03843c8f",
+      "pubDate": "2026-12-07T21:44:08Z",
+      "title": "Stock Market Today: Dow Falls, Megacaps Shine; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage)",
+      "summary": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Anthropic CEO Dario Amodei gave a warning."
+    },
+    {
+      "ticker": "META",
+      "id": "0c413b50-c844-3bf3-b7fb-08df64391364",
+      "pubDate": "2026-12-07T21:10:36Z",
+      "title": "Nvidia, Tesla Drag the Nasdaq Down 360 Points: Stock Market Today",
+      "summary": "Several mega-cap stocks tumbled Monday after Nvidia officially delayed its 10-Q filing and Tesla and SpaceX ended merger talks."
+    },
+    {
+      "ticker": "META",
+      "id": "5419d1ff-e55e-3d5a-9285-c5b1d3cee5af",
+      "pubDate": "2026-12-07T20:43:09Z",
+      "title": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B",
+      "summary": "Applied Digital and TeraWulf are returning to high-yield debt markets to bankroll their massive data computing hubs backed by major tech tenants."
+    },
+    {
+      "ticker": "META",
+      "id": "bfb3b9d8-aae0-3025-8084-1cc85fdcf4fe",
+      "pubDate": "2026-12-07T19:44:15Z",
+      "title": "Why Arm Stock Was Falling Today",
+      "summary": "Arm got caught up in the broader AI sell-off today."
+    },
+    {
+      "ticker": "JPM",
+      "id": "a5ec9b9b-1a90-4314-a517-3e7faaf26a87",
+      "pubDate": "2026-12-07T20:25:16Z",
+      "title": "JPMorgan: 'The AI supercycle remains intact' despite the sell-off in AI stocks",
+      "summary": "Wall Street has buried the AI trade, but JPMorgan's research team thinks investors are missing the bigger picture."
+    },
+    {
+      "ticker": "JPM",
+      "id": "938094d7-6ae7-4497-8f79-46eb581c69c3",
+      "pubDate": "2026-12-07T14:46:35Z",
+      "title": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
+      "summary": "JPMorgan Chase CEO Jamie Dimon warned Saturday that corporate America's rush to shore up its technology infrastructure against mounting artificial intelligence threats is likely to lead to more operational disruptions."
+    },
+    {
+      "ticker": "JPM",
+      "id": "cc93453f-28f7-46af-9b3d-4858d9091a58",
+      "pubDate": "2026-12-07T12:00:00Z",
+      "title": "Why private equity may be eyeing law firms like Morgan & Morgan",
+      "summary": "Private equity has already pushed into accounting firms, and now it's circling the legal industry. Morgan &amp; Morgan founder John Morgan tells Yahoo Finance Executive Editor Brian Sozzi that he's retained JPMorgan and taken meetings with big investors, and why Wall Street and private equity are now competing with him using \"their ammunition\"."
+    },
+    {
+      "ticker": "JPM",
+      "id": "3578d06a-add6-39e2-a942-4bbc4aec4fa6",
+      "pubDate": "2026-12-07T23:40:49Z",
+      "title": "JPMorgan is Falling Behind on Tokenization, Despite $7 Billion in Volume",
+      "summary": "JPMorgan's Kinexys ranks 21st of 21 tokenization platforms on the BeInCrypto Live Index, while US startups Securitize and Superstate lead. Here's why."
+    },
+    {
+      "ticker": "JPM",
+      "id": "77f6d65a-36a0-3c40-a23d-73c3e0f95bdb",
+      "pubDate": "2026-12-07T23:27:08Z",
+      "title": "Why GE Vernova Stock Got Mashed on Monday",
+      "summary": "Investors don't like it when their stock is downgraded, and they sure didn't appreciate this chop."
+    },
+    {
+      "ticker": "JPM",
+      "id": "1084239b-1e0c-3aee-afce-d2f7092622a6",
+      "pubDate": "2026-12-07T22:58:19Z",
+      "title": "Former House Speaker Paul Ryan to Join JPMorgan\u2019s Board",
+      "summary": "JPMorgan Chase announced Monday that former House Speaker Paul Ryan has been elected to be a director of the company."
+    },
+    {
+      "ticker": "JPM",
+      "id": "86497359-f49b-327a-94da-5247b22cea32",
+      "pubDate": "2026-12-07T19:05:30Z",
+      "title": "GE Vernova Stocks Fall 6.96% as JPMorgan Calls Peak Power Orders",
+      "summary": "JPMorgan downgrades GE Vernova to Neutral, cuts its target to $950, and warns AI capex leaders are signaling a spending peak."
+    },
+    {
+      "ticker": "JPM",
+      "id": "34f6b628-ac37-3179-be5c-02558b5a41fe",
+      "pubDate": "2026-12-07T17:40:23Z",
+      "title": "Market Chatter: JPMorgan in Talks With AI Firms on Direct Card Payment Integrations",
+      "summary": "JPMorgan Chase (JPM) is discussing direct integrations that would let AI agents use customers' Chase"
+    },
+    {
+      "ticker": "JPM",
+      "id": "9bfcf1e1-6d3d-3378-9839-fd3def9b0092",
+      "pubDate": "2026-12-07T17:31:42Z",
+      "title": "Blue Origin Takes $10 Billion From Outsiders to Chase SpaceX",
+      "summary": "Bezos' rocket company raised more than $10 billion from outside backers for the first time"
+    },
+    {
+      "ticker": "GS",
+      "id": "7d913498-dbb0-32e6-adb3-59b1e18f0cd2",
+      "pubDate": "2026-12-07T19:07:59Z",
+      "title": "Goldman Sachs sends strong signal to airline stock investors",
+      "summary": "The investment bank reinstated a Buy rating for Allegiant Travel."
+    },
+    {
+      "ticker": "GS",
+      "id": "d6b2c953-62e9-3335-8a0a-ad7925392052",
+      "pubDate": "2026-12-07T16:26:29Z",
+      "title": "Dow Jones Today: What Investors Should Watch in Noontime Trading",
+      "summary": "An AI selloff is rattling Wall Street, yet the Dow is bending far less than the Nasdaq. A surprise jobs miss, a looming Fed decision, and one overlooked portfolio blind spot could change how safe your blue chips really are."
+    },
+    {
+      "ticker": "GS",
+      "id": "72da7791-885c-3e75-850a-ff5ed797b2f6",
+      "pubDate": "2026-12-07T14:28:46Z",
+      "title": "Goldman Sachs Flags Major Risk for Stock Market Investors",
+      "summary": "Wall Street's most powerful growth engine could lose momentum."
+    },
+    {
+      "ticker": "GS",
+      "id": "8308f34a-b2aa-366d-ab40-82c0875a631c",
+      "pubDate": "2026-12-07T12:47:07Z",
+      "title": "Goldman Sachs Raised Its Dividend 25% This Year and Still Pays Out Less Than a Third of Its Earnings",
+      "summary": "Goldman Sachs has raised its payout twice this year, yet the stock keeps sliding. Earnings aren't the real constraint on the next hike, and one regulatory number could decide whether the raises continue."
+    },
+    {
+      "ticker": "GS",
+      "id": "7ab0a38e-b0bc-3dda-be49-aa31b220412e",
+      "pubDate": "2026-12-07T12:34:46Z",
+      "title": "Goldman\u2019s Oppenheimer Sees Hyperscalers as \u2018Defensive\u2019 AI Plays",
+      "summary": "The world\u2019s biggest AI infrastructure companies remain relatively defensive investments despite concerns over surging spending and stretched technology valuations, according to Peter Oppenheimer at Goldman Sachs Group Inc."
+    },
+    {
+      "ticker": "GS",
+      "id": "177ed542-40c2-3f83-ba09-d23df644f079",
+      "pubDate": "2026-12-07T10:00:06Z",
+      "title": "AI boom could mint new geopolitical power players, Goldman Sachs says",
+      "summary": "The AI boom could elevate certain countries into geopolitical power players, thanks to resources the U.S. and China cannot readily replicate, per a Goldman Sachs report shared exclusively with Axios."
+    },
+    {
+      "ticker": "GS",
+      "id": "ef3df0e4-4d95-34a3-9048-42358d0a707c",
+      "pubDate": "2026-12-07T01:07:58Z",
+      "title": "Australian Dividend Stocks To Watch In December 2026",
+      "summary": "Australian investors have just watched the Prime Minister admit that generous cost of living support helped push inflation higher, and that matters for anyone relying on dividends. When inflation bites, reliable and growing cash payouts become more valuable to household budgets. This article looks at large Australian companies with a long record of lifting dividends, and highlights three dividend aristocrat stocks from that group that income focused investors may want on their radar. The..."
+    },
+    {
+      "ticker": "GS",
+      "id": "96e7037f-e437-35a1-b2d9-2d3f85b91967",
+      "pubDate": "2026-12-06T20:07:28Z",
+      "title": "Top 3 Dividend Stocks To Watch In December 2026",
+      "summary": "With the Federal Reserve expected to raise interest rates again to fight stubborn inflation, dependable dividend income suddenly looks a lot more interesting than hype driven growth stories. Big, established businesses that keep raising their payouts can help offset the bite from higher borrowing costs. This article walks through three long running dividend growers from a screen of large caps with consistently rising payouts and compares their yields, dividend growth and payout ratios. The..."
+    },
+    {
+      "ticker": "GS",
+      "id": "7ba742e8-e3e3-3703-a915-3f03ee71078e",
+      "pubDate": "2026-12-06T17:00:50Z",
+      "title": "4 Healthcare Dividend Stocks for the Week Ahead",
+      "summary": "One insurer is sliding after a Wall Street downgrade, while a drugmaker faces the slow fade of its biggest franchise. Four healthcare payers each have a payout date circled on the calendar, and only some have the cash flow to back it up."
+    },
+    {
+      "ticker": "BAC",
+      "id": "6db947bc-292a-463d-8034-508d350d9c01",
+      "pubDate": "2026-12-07T18:24:30Z",
+      "title": "Lower-income consumers are leading this year's holiday spending growth",
+      "summary": "Low-income consumers aren't holding back spending this holiday season, bucking K-shaped economy trends."
+    },
+    {
+      "ticker": "BAC",
+      "id": "816beb02-8fec-30de-9ea8-6c8109a015ca",
+      "pubDate": "2026-12-07T23:20:27Z",
+      "title": "Bank of America\u2019s $80 Target Says Roblox\u2019s Selloff Went Too Far",
+      "summary": "Key TakeawaysBank of America upgraded Roblox to Buy from Neutral and raised its price target to $80 from $48, about 34% above Friday\u2019s close. The firm says AI tools that cut the cost of making games give Roblox\u2019s integrated platform the lead in a race Unity is also in."
+    },
+    {
+      "ticker": "BAC",
+      "id": "b2364bdb-c81a-3e9e-93a5-b51889826fff",
+      "pubDate": "2026-12-07T20:17:32Z",
+      "title": "Want $7,100 In Passive Income? Invest $62,500 In Each of These 4 Big Bank Stocks",
+      "summary": "Four big banks raised their payouts this year, yet none of them is a high-yielder, and one has a track record of slashing dividends. Which lender pays the most, and which hidden risk could threaten a retiree's paycheck?"
+    },
+    {
+      "ticker": "BAC",
+      "id": "ff63ef56-4457-3252-a571-baf95e716027",
+      "pubDate": "2026-12-07T19:37:30Z",
+      "title": "Coca-Cola, Bank of America and Chevron Pay Berkshire Hathaway $2 Billion a Year in Dividends",
+      "summary": "Key TakeawaysBerkshire Hathaway\u2019s stakes in Coca-Cola, Bank of America and Chevron pay it about $2. 03 billion a year in dividends at current rates."
+    },
+    {
+      "ticker": "BAC",
+      "id": "eaca5cea-ea89-341a-851a-97094ed075c4",
+      "pubDate": "2026-12-07T19:16:03Z",
+      "title": "Bank of America Spots Major Advantage for Costco Stock",
+      "summary": "A shifting consumer landscape could work in Costco's favor."
+    },
+    {
+      "ticker": "BAC",
+      "id": "90d5f320-a0f6-39e0-9cd8-34b8a9cfec6d",
+      "pubDate": "2026-12-07T18:45:30Z",
+      "title": "Bank of America Makes Stunning U-Turn on Roblox Stock",
+      "summary": "An overlooked opportunity could transform the company's financial future."
+    },
+    {
+      "ticker": "BAC",
+      "id": "06019b4a-e915-3889-88c3-d0b6a2a23915",
+      "pubDate": "2026-12-07T18:30:00Z",
+      "title": "BofA starts Broadridge at 'buy', sees AI boosting investor positions and tokenization fears as overblown",
+      "summary": "BofA Global Research has initiated coverage of Broadridge Financial Solutions Inc (NYSE:BR) with a 'buy' rating and a $256 price objective, arguing that fears over stock tokenization have pushed the shares to a six-year valuation low ahead of an expected acceleration in revenue..."
+    },
+    {
+      "ticker": "BAC",
+      "id": "db490058-58db-3ee6-8c9f-159dca2e208d",
+      "pubDate": "2026-12-07T18:11:17Z",
+      "title": "Bank Of America (BAC) Could Be 24% Undervalued After Fresh Bond Issuance",
+      "summary": "Bank of America (BAC) has been busy in the bond market, issuing a run of senior unsecured notes with fixed coupons and callable features that extend out to 2038. Recent bond issuance and new CashPro features land at a tricky moment for Bank of America\u2019s equity investors, with the share price at $46.80 after declining 5.3% over the past month and 24.99% over the past quarter. Short term momentum has been weak, with the 1-day share price return down 1.45% and the 7-day move down 3.78%, while..."
+    },
+    {
+      "ticker": "BAC",
+      "id": "9099f61c-09c7-3675-916d-ae31cef91e85",
+      "pubDate": "2026-12-07T16:55:22Z",
+      "title": "IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 on a Post-Quantum Encryption Push. Can the Stock Get There by 2027?",
+      "summary": "A federal push for quantum-proof encryption has sent IBM surging while Microsoft slides, and one Wall Street bank now sees much higher ground ahead. Bulls and bears disagree sharply on whether a looming Quantum Day can turn the hype into revenue."
+    },
+    {
+      "ticker": "SPY",
+      "id": "12e25351-88e9-3116-b61f-62d793476fd7",
+      "pubDate": "2026-12-07T21:17:11Z",
+      "title": "MAIA: Mo Sparks Explains Direxion's Trillion-Dollar Companies ETF, ft. Mo Sparks | ETF IQ",
+      "summary": "Mo Sparks, chief product officer at Direxion, joins Scarlet Fu and Eric Balchunas on \"Bloomberg ETF IQ.\" They discuss the Direxion Trillions ETF (ticker: TRLL)."
+    },
+    {
+      "ticker": "SPY",
+      "id": "abe4b829-3cf1-3279-b61a-d8d1c025fe51",
+      "pubDate": "2026-12-07T19:30:09Z",
+      "title": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected?",
+      "summary": "Quick Read President Donald Trump says Federal Reserve Chair Kevin Warsh called to praise the strength of the U.S. economy, but Trump worries that strong economic data could give the Fed another reason to raise interest rates. With November\u2019s jobs..."
+    },
+    {
+      "ticker": "SPY",
+      "id": "6c2a6cc4-f575-352c-8a02-968c56924ec6",
+      "pubDate": "2026-12-07T18:47:15Z",
+      "title": "Cisco Has Raised Its Dividend 62% Since 2017. Here\u2019s What $1,000 Invested Then Would Be Worth Today",
+      "summary": "Wall Street long filed Cisco under boring, yet AI networking demand is rewriting that story. A decade of reinvested dividends tells a surprising tale, but the ride included a brutal 2022 and a catch that income seekers should weigh first."
+    },
+    {
+      "ticker": "SPY",
+      "id": "b88d326e-3905-346f-8b17-d91529126c48",
+      "pubDate": "2026-12-07T18:28:07Z",
+      "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
+      "summary": "If you had put $1 million into the SPDR Dow Jones Industrial Average ETF (DIA) five years ago and reinvested every dividend, you would have had about $1.6 million at Friday's close. That's a solid result, but the same money in an S&P 500 fund would have grown about $120,000 more. What you got in return was a gentler ride, because the Dow fund fell less in the bad stretches, including the slide since early October. So whether it's a good buy comes down to which you value more, the bigger gain or"
+    },
+    {
+      "ticker": "SPY",
+      "id": "4690e85e-84fb-320d-8029-a1e766b0b6f0",
+      "pubDate": "2026-12-07T17:07:27Z",
+      "title": "Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip?",
+      "summary": "Nike looks cheap on a low P/E and a fat dividend, but a credit downgrade, a one-time tariff windfall, and rising rates complicate the math. One date later this month could reveal whether the bargain is real."
+    },
+    {
+      "ticker": "SPY",
+      "id": "9bf8ac76-db7a-3b83-b374-f0996dccfbc9",
+      "pubDate": "2026-12-07T14:47:17Z",
+      "title": "Suze Orman Expects a Quarter-Point Fed Rate Hike but Still Sees Stocks Rising in 2027",
+      "summary": "Suze Orman thinks the Fed is making a mistake, yet she expects it to act anyway. Her surprising wish for a market drop reveals who gains from a shaky 2027 and who could get hurt."
+    },
+    {
+      "ticker": "SPY",
+      "id": "0222436b-2fb4-3348-8439-d7b1f0dcbbe1",
+      "pubDate": "2026-12-07T14:20:21Z",
+      "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+      "summary": "A collapsed mega-merger, a DOJ probe and a heavyweight chip stock in freefall have the index starting the week bruised. Yet one quiet signal suggests the panic may be smaller than it looks, and a 2 p.m. Fed statement could change the picture."
+    },
+    {
+      "ticker": "SPY",
+      "id": "21935f37-5cca-3e4f-a0a2-308c8dd6bde0",
+      "pubDate": "2026-12-07T14:18:01Z",
+      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
+      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.3% and the actively tr"
+    },
+    {
+      "ticker": "SPY",
+      "id": "3dd91b5d-24dd-30c0-80ef-eba5ce5a64ab",
+      "pubDate": "2026-12-07T13:41:08Z",
+      "title": "Will the S&P 500 Survive the Fed\u2019s Next Surprise?",
+      "summary": "The Federal Reserve and its Chair, Kevin Warsh, have all but boxed themselves in. Rates aren't coming down on Wednesday. In fact, they are almost certainly going up, and inflation risk isn't gone yet."
+    },
+    {
+      "ticker": "QQQ",
+      "id": "4d9fc1ca-1921-3c03-934b-f347bb09cb24",
+      "pubDate": "2026-12-07T21:33:31Z",
+      "title": "A Monthly Paycheck Is Good. QDTE Pays Weekly. Here\u2019s What a $200,000 Position Collected in November",
+      "summary": "One Nasdaq-100 fund sends a check every week, but a single month can bring four paydays or five, and the share price may be sliding underneath them. What does that rhythm mean for retirees who budget around bills?"
+    },
+    {
+      "ticker": "QQQ",
+      "id": "6a1ae263-14c1-375f-9d57-87ee6d2f2713",
+      "pubDate": "2026-12-07T18:17:14Z",
+      "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
+      "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I"
+    },
+    {
+      "ticker": "QQQ",
+      "id": "2f6cb31e-f76f-315a-9b11-68452fe8a456",
+      "pubDate": "2026-12-07T14:23:14Z",
+      "title": "2 Legends, 1 Bubble: Julian Robertson Quit and Stanley Druckenmiller Chased Tech in 2000",
+      "summary": "One legend sat out the dot-com mania and lost his firm. Another bailed, then bought the top and torched billions. With AI chips shaking Wall Street again, their opposite mistakes hold a warning for anyone deciding whether to stay in or step aside."
+    },
+    {
+      "ticker": "QQQ",
+      "id": "50e27a88-f2ee-3fd7-827f-5fe6eeb72a57",
+      "pubDate": "2026-12-07T14:15:45Z",
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+      "summary": "Two of Wall Street's most widely held stocks are sliding before the opening bell, and neither move has a clear explanation. With a Fed decision looming midweek, the real test for tech may be what comes after the rate call."
+    },
+    {
+      "ticker": "QQQ",
+      "id": "fe31de4f-e033-35ae-8a7d-4899bc124afa",
+      "pubDate": "2026-12-07T12:51:25Z",
+      "title": "Is VOO Enough For Retirement On Its Own?",
+      "summary": "The Vanguard S&P 500 ETF (VOO) fell about 11% from its October record to its November low, a reminder of what one fund does to your savings in a drop. It is an ETF, a fund that trades like a single stock, and it follows the S&P 500 index, a list of the largest US companies. It has grown its owners' money well. As your only holding once you live off it, though, it falls as far as the market and pays little cash."
+    },
+    {
+      "ticker": "QQQ",
+      "id": "4cbca581-8dde-3db9-bb11-caa1d161a336",
+      "pubDate": "2026-12-07T11:51:03Z",
+      "title": "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week",
+      "summary": "The Federal Reserve's rate decision and November CPI report will put interest-rate expectations in focus, with the 10-year Treasury yield hovering around 5%."
+    },
+    {
+      "ticker": "QQQ",
+      "id": "d9c3cab8-8277-3420-a5e3-32e48063b6ed",
+      "pubDate": "2026-12-07T09:18:05Z",
+      "title": "Retail Therapy: Consumer ETFs Slip But JMIA, SG, CELH Buck The Trend \u2014 M, STLA, DKS Stocks Drag",
+      "summary": "Deal news and buybacks lifted some consumer names, while outlook worries, cash flow doubts and a post-earnings pullback hit others."
+    },
+    {
+      "ticker": "QQQ",
+      "id": "5c3da273-9f37-309a-9602-636a0bfa0c26",
+      "pubDate": "2026-12-07T03:14:02Z",
+      "title": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
+      "summary": "One industry is behind most of the fund's 14% drop."
+    },
+    {
+      "ticker": "AMD",
+      "id": "0a79736c-5d59-369d-8cd0-ea81c2e25460",
+      "pubDate": "2026-12-08T00:17:48Z",
+      "title": "Hewlett Packard Enterprise (HPE) Unveils Sovereign Cloud Push And New AI Infrastructure Tie Up",
+      "summary": "Hewlett Packard Enterprise (NYSE:HPE) expanded its sovereign cloud solutions for regulated sectors, targeting tighter control over sensitive data. The group unveiled a new partnership with AMD, aimed at building scalable AI infrastructure for large enterprise and government workloads. HPE also outlined broader financial and technology platform updates intended to support AI focused modernization projects across its customer base. The sovereign cloud push and AMD AI partnership matter, but..."
+    },
+    {
+      "ticker": "AMD",
+      "id": "dbeeaff9-4b16-3360-82d0-9f9f6df4ce67",
+      "pubDate": "2026-12-07T23:40:55Z",
+      "title": "Warning for Nvidia: \u201cIf We Believe\u201d A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards",
+      "summary": "Key TakeawaysAt a Senate hearing on Dec. 3, a senator read CEO Jensen Huang a CNBC report that 16 NVIDIA A800 chips trained the AI on a Chinese satellite that Iran later bought."
+    },
+    {
+      "ticker": "AMD",
+      "id": "03f94062-b904-3284-ba93-86e352f13994",
+      "pubDate": "2026-12-07T22:53:28Z",
+      "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+      "summary": "Today, Dec. 7, 2026, Nvidia shares slid as investors weighed the filing delay and the regulatory scrutiny ahead."
+    },
+    {
+      "ticker": "AMD",
+      "id": "98bd27dd-e7c3-3582-83e3-6d0eeb18e1de",
+      "pubDate": "2026-12-07T21:27:00Z",
+      "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
+      "summary": "The market for wafer fabrication equipment is expected to more than double by 2029."
+    },
+    {
+      "ticker": "AMD",
+      "id": "7fc976cc-c8a6-3716-a532-ecac1b03bd8a",
+      "pubDate": "2026-12-07T21:10:00Z",
+      "title": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
+      "summary": "Amid broader ups and downs in technology, semiconductor stocks could be reaching a crucial level. Beware these signs."
+    },
+    {
+      "ticker": "AMD",
+      "id": "a5392e33-02dd-40c0-8a48-d5b4b4e86b12",
+      "pubDate": "2026-12-07T13:28:23Z",
+      "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+      "summary": "Nvidia stock led the chip sector lower on Monday, while Micron also sank on the heels of a downgrade."
+    },
+    {
+      "ticker": "AMD",
+      "id": "2b3e07b5-fb47-31b0-a606-fdff1b9cb5fe",
+      "pubDate": "2026-12-07T20:22:47Z",
+      "title": "Can Advanced Micro Devices (AMD) Turn Its Helios Rollout Into Sustained Sales?",
+      "summary": "Advanced Micro Devices, Inc. (NASDAQ:AMD) holds sixth place in our list of 10 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027. Hedge funds\u2019 most widely held semiconductor investments extend across AI processor design, memory, foundry manufacturing and analog chips. Those businesses face different demand trends as investors look toward 2027. World Semiconductor Trade [\u2026]"
+    },
+    {
+      "ticker": "AMD",
+      "id": "e4116f41-3b57-3ccf-aa47-1bb3f026b81c",
+      "pubDate": "2026-12-07T20:12:17Z",
+      "title": "Hewlett Packard Enterprise Unveils AI Expansion, Led by $1.2 Billion Vultr Order",
+      "summary": "Hewlett Packard Enterprise (NYSE:HPE) unveiled an expanded lineup of artificial intelligence infrastructure, networking and security products at its HPE Discover event in Barcelona, highlighting a $1.2 billion order from cloud infrastructure provider Vultr for AMD Helios systems. HPE said Vultr is"
+    },
+    {
+      "ticker": "NFLX",
+      "id": "8680c1e7-4270-3689-a70a-7ae9d05bf6b6",
+      "pubDate": "2026-12-08T00:14:42Z",
+      "title": "Ad Growth Plans Could Be A Game Changer For Netflix Stock (NFLX)",
+      "summary": "Netflix Co-CEO Ted Sarandos used the UBS Global Media and Communications Conference in New York to outline how advertising, live content and selective theatrical tests fit into the streaming group's next phase of growth, while acknowledging earlier delays in rolling out ad tools and partner integrations. Sarandos highlighted that Netflix estimates it accounts for 8% to 10% of global TV viewing and around 40% penetration of its addressable market, which puts more pressure on advertising,..."
+    },
+    {
+      "ticker": "NFLX",
+      "id": "453a2e12-b575-38d2-a95d-1690877fb98e",
+      "pubDate": "2026-12-07T22:12:11Z",
+      "title": "Netflix Sees Room for Growth as 2027 Slate, Live Events and Ads Take Shape",
+      "summary": "Netflix (NASDAQ:NFLX) plans to maintain its broad mix of television, movies and live events as it looks toward 2027, with Co-CEO Ted Sarandos saying the company has room to grow revenue and margins while continuing to invest in programming. Sarandos said Netflix has delivered double-digit growth in"
+    },
+    {
+      "ticker": "NFLX",
+      "id": "e60632ed-cf72-3833-b15b-1b2da923fe01",
+      "pubDate": "2026-12-07T20:56:20Z",
+      "title": "Netflix's Sarandos Says Ad Program Will Continue to Grow Successfully",
+      "summary": "Netflix (NFLX) Co-CEO Ted Sarandos said he's confident that the company's advertising program will c"
+    },
+    {
+      "ticker": "NFLX",
+      "id": "d9211535-d031-338c-8d25-4c531b0e7bb9",
+      "pubDate": "2026-12-06T14:33:44Z",
+      "title": "Netflix Is Down 36% This Year and Looks Cheap. Is a $2.8 Billion One-Time Fee Hiding the Real Picture?",
+      "summary": "Netflix shares keep sliding after earnings, yet one giant line item may be distorting how healthy the profits look. Strip it out and a different picture emerges, one that could change how you read this beaten-down stock."
+    },
+    {
+      "ticker": "NFLX",
+      "id": "26e4f414-e15c-3698-8590-ccac2b34e136",
+      "pubDate": "2026-12-05T22:07:21Z",
+      "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
+      "summary": "Jim Cramer coined FANG in 2013 and told viewers to buy all four stocks immediately. Today's prices tell a more complicated story, and a rough 2026 has put one member of the group in real trouble."
+    },
+    {
+      "ticker": "NFLX",
+      "id": "7755e914-4679-325d-80b7-b404a55d2f0a",
+      "pubDate": "2026-12-05T19:03:00Z",
+      "title": "Netflix appears to have a movie night problem as YouTube surges",
+      "summary": "Netflix hired two theater-friendly Warner Bros. film bosses. Why it needed them says a lot about where your Friday nights are going."
+    },
+    {
+      "ticker": "NFLX",
+      "id": "4cf3af8c-7cfd-3291-a8d5-dd890a29e510",
+      "pubDate": "2026-12-05T17:22:32Z",
+      "title": "Netflix Stock\u2019s P/E Is 17. Its 13-Year Median Is 55. Time to Buy the Dip?",
+      "summary": "Three straight earnings reports sent Netflix shares tumbling, and its valuation now sits near a 13-year low. But a one-time Warner Bros. Discovery fee distorts the picture, and the real multiple tells a different story."
+    },
+    {
+      "ticker": "NFLX",
+      "id": "3ce1d065-7ce9-3cbb-a2fe-b3f600acf0c9",
+      "pubDate": "2026-12-05T12:47:04Z",
+      "title": "Disney Suspended Its Dividend in 2020. Now It\u2019s Raising the Payout by 33%",
+      "summary": "Disney went four years without paying shareholders a dime, then restarted and kept raising. Free cash flow looks healthy, but billions in buybacks and a massive parks buildout compete for the same dollars. Which spending gives way first if growth stalls?"
+    },
+    {
+      "ticker": "NFLX",
+      "id": "9478e319-8489-3e85-b676-0f4df953fd40",
+      "pubDate": "2026-12-05T11:37:02Z",
+      "title": "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing?",
+      "summary": "Streaming is almost all of one company's revenue and a little piece of the other's."
+    },
+    {
+      "ticker": "NFLX",
+      "id": "37668e88-11f2-33d2-b5a7-32486b46a1f7",
+      "pubDate": "2026-12-04T22:11:38Z",
+      "title": "No, Netflix Is Not a Value Stock: Its \u201cP/E of 18\u201d Includes the $2.8 Billion Break-Up Fee",
+      "summary": "Key TakeawaysNetflix stock closed at $57. 98 on Dec."
+    },
+    {
+      "ticker": "BA",
+      "id": "f5723856-6c52-3335-a79d-5347d05ead8e",
+      "pubDate": "2026-12-08T00:18:08Z",
+      "title": "What Is Boeing (BA) Telling Investors About Its 737 Lawsuit Risk?",
+      "summary": "Boeing (NYSE:BA) faces a new class action lawsuit claiming misstatements about 737 production capacity and delivery timelines. The complaint, filed on behalf of investors, alleges executives ignored or downplayed manufacturing issues affecting 737 output. Plaintiffs argue Boeing's public guidance on ramp up plans and aircraft deliveries did not reflect internal production constraints. This fresh class action over 737 production and delivery disclosures is important context but only one piece..."
+    },
+    {
+      "ticker": "BA",
+      "id": "8ec5f856-b69d-33a7-b6ec-01e9f2a90243",
+      "pubDate": "2026-12-07T21:19:56Z",
+      "title": "Boeing Stock Slides As Analyst Cuts 737 Production, Free Cash Flow Forecasts",
+      "summary": "Boeing's 737 production outlook suffers another blow. Analysts cuts targets after conversation with former supplier. BA shares retreat."
+    },
+    {
+      "ticker": "BA",
+      "id": "cee01fc0-e5c7-37ff-b3b6-1009cf734daf",
+      "pubDate": "2026-12-07T20:33:45Z",
+      "title": "Why So Many Planes Are On Backlog",
+      "summary": "Why can\u2019t they just make planes faster? Subscribe to The Hustle:\ud83d\udd17 https://clickhubspot.com/vu3lGet the 5-minute newsletter keeping 2M+ innovators in the loop\ud83d\udd17 https://clickhubspot.com/3klnAbout HubSpot: HubSpot is a customer platform that provides education, software, and support to help businesses grow better. The platform includes marketing, sales, service, commerce, operations, and website management products that start free and scale to meet our customers\u2019 needs at any stage of growth. Today, thousands of customers around the world use HubSpot\u2019s powerful and easy-to-use tools and apps to attract, engage, and delight customers.#TheHustle #HubSpot"
+    },
+    {
+      "ticker": "BA",
+      "id": "e81a8a5e-fa9d-3d60-b435-db6254d5b5d7",
+      "pubDate": "2026-12-07T20:07:09Z",
+      "title": "Analysis-US defense tech boom heads for shakeout as startups fight for Pentagon dollars",
+      "summary": "By Mike Stone and Joe Brock SIMI VALLEY, California, Dec 7 (Reuters) - The flood of Silicon Valley money into US defense technology companies is setting the stage for a wave of consolidation, with"
+    },
+    {
+      "ticker": "BA",
+      "id": "df03fd51-aa36-3a27-ae41-0b314a4e4443",
+      "pubDate": "2026-12-07T18:52:05Z",
+      "title": "Scott Galloway Wants SpaceX Nationalized: Musk Controls \u201cTwo-Thirds of the Active Satellites\u201d",
+      "summary": "Key TakeawaysScott Galloway wants Washington to control SpaceX\u2019s national security decisions, since Elon Musk controls two-thirds of the active satellites in orbit. He held up Boeing and Lockheed Martin as better governed, but the Space Force moved six launches to SpaceX when their joint venture\u2019s rocket was grounded this year."
+    },
+    {
+      "ticker": "BA",
+      "id": "680cb916-29cd-31fa-b6a4-c75e1f7957df",
+      "pubDate": "2026-12-07T17:29:28Z",
+      "title": "Archer Aviation owns Boeing\u2019s former entities, cuts over 400 workers",
+      "summary": "The Silicon Valley startup is cutting 20% of the workforce across Wisk Aero, Skygrid and Insitu, which it acquired from Boeing on Dec. 1. The company is also cutting workers at its California site."
+    },
+    {
+      "ticker": "BA",
+      "id": "b55242ad-67b0-352f-b8df-d2b7232fc002",
+      "pubDate": "2026-12-07T14:33:54Z",
+      "title": "Own Nvidia Stock? History Is On Your Side",
+      "summary": "If you own Nvidia, Friday was another hard day. The stock fell nearly 8% after the company delayed its quarterly report, and it now sits about 42% below its October record. The giants we track are on your side: since 2012, each of their falls this deep got back to its old high within three years, and the cash their businesses brought in was higher two years on. Not every giant did: PayPal, Boeing, Disney and Nike, each worth more than $100 billion at its record, are still below it. For Nvidia, t"
+    },
+    {
+      "ticker": "BA",
+      "id": "3ab7e3f8-52e7-3c42-87f4-a89350b13cc4",
+      "pubDate": "2026-12-07T13:27:09Z",
+      "title": "Boeing vs Airbus: quality versus recovery in the aerospace duopoly",
+      "summary": "Investing.com -- Boeing Co (BA) offers more revenue recovery potential, but Airbus SE (AIR) currently has the stronger financial engine: consistent profits, positive free cash flow, and much lower leverage."
+    },
+    {
+      "ticker": "BA",
+      "id": "56e9022e-ef75-33d9-8800-73c0e051cc04",
+      "pubDate": "2026-12-07T11:02:44Z",
+      "title": "Can Boeing Stock Jump 40% From $169?",
+      "summary": "If you own Boeing stock or are weighing it, the question is what could lift it a long way from here. The stock closed at about $169 on Friday, roughly a third below its highest close of the past year. We think the opportunity ahead is cash: whether Boeing can turn its huge pile of airplane orders into money as its 737 factory speeds up. That is hard to judge, because over the past year the business kept almost nothing as free cash flow. So what would turning those orders into cash look like."
+    },
+    {
+      "ticker": "DIS",
+      "id": "f7ba2c9a-331e-3217-8834-855fe463f69a",
+      "pubDate": "2026-12-07T16:00:11Z",
+      "title": "Walt Disney (DIS) Is Up 2.19% in One Week: What You Should Know",
+      "summary": "Does Walt Disney (DIS) have what it takes to be a top stock pick for momentum investors? Let's find out."
+    },
+    {
+      "ticker": "DIS",
+      "id": "e73ff456-84e2-3249-a04b-5d50566cf10d",
+      "pubDate": "2026-12-07T16:00:08Z",
+      "title": "Disney (DIS) Upgraded to Buy: Here's Why",
+      "summary": "Disney (DIS) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #2 (Buy)."
+    },
+    {
+      "ticker": "DIS",
+      "id": "57c0adf6-0ae2-3a2d-ab54-103db036141c",
+      "pubDate": "2026-12-07T13:30:02Z",
+      "title": "Is Disney (DIS) a Buy as Wall Street Analysts Look Optimistic?",
+      "summary": "The average brokerage recommendation (ABR) for Disney (DIS) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?"
+    },
+    {
+      "ticker": "DIS",
+      "id": "073f79d7-cf90-35ec-b258-4e49ca528d34",
+      "pubDate": "2026-12-06T23:39:00Z",
+      "title": "\u2018Hunger Games\u2019 Tops the Box Office Again as Hollywood Closes In on $10 Billion Record",
+      "summary": "Lionsgate\u2019s latest movie in the Hunger Games franchise thrashed two offerings from Comcast Universal Pictures\u2014Focker In-Law and Violent Night 2."
+    },
+    {
+      "ticker": "DIS",
+      "id": "63dd6937-0b36-3024-8ca1-fc31797f0524",
+      "pubDate": "2026-12-06T23:14:26Z",
+      "title": "Walt Disney (DIS) Locked In A Permanent AI License For $20 Million",
+      "summary": "Walt Disney (NYSE:DIS) has secured a permanent, nonexclusive license to use Character.AI intellectual property through that firm's bankruptcy auction. The license covers Character.AI technology and related assets, giving Disney rights to deploy the tools across its own digital products. The agreement emerges from bankruptcy proceedings that have redistributed Character.AI assets among multiple bidders rather than a single acquiring company. Disney's permanent Character.AI license is..."
+    },
+    {
+      "ticker": "DIS",
+      "id": "612fd390-42a2-349c-aaf3-38cb33f1462c",
+      "pubDate": "2026-12-06T11:08:00Z",
+      "title": "Warren Buffett bought 5% of Disney in 1966 and sold too soon. Decades later, he helped it buy ABC and ESPN",
+      "summary": "Warren Buffett saw Disney as a bargain in 1966, sold early, then returned as a seller when Disney paid $19 billion for Capital Cities/ABC and ESPN."
+    },
+    {
+      "ticker": "DIS",
+      "id": "f31a0009-42a8-354f-994f-b933ff5e80a2",
+      "pubDate": "2026-12-05T09:11:27Z",
+      "title": "Disney Has Ripped 23% in a Year. Josh Brown Expects Avengers to Be \u201cGigantic.\u201d Is It Too Late to Buy?",
+      "summary": "Key TakeawaysDisney stock is up 23% in the past year as fiscal 2026 adjusted EPS rose 18% and streaming operating income nearly doubled. Disney\u2019s parks profit grew 20% in its fiscal fourth quarter, helped by an extra week, while profit at Universal\u2019s parks fell at Comcast."
+    },
+    {
+      "ticker": "XOM",
+      "id": "6fc5920d-092a-3d25-b0bc-7245c5678ade",
+      "pubDate": "2026-12-07T16:53:24Z",
+      "title": "A 70-Year-Old Living on Social Security and $900 a Month From His IRA Will Sell $130,000 of Exxon Stock He\u2019s Held Since 1994 and Trigger a Tax Torpedo",
+      "summary": "His taxable income is nearly nothing today, and the roof still needs replacing. One stock sale could turn a quiet retirement budget into a surprise IRS bill, and a simple calendar move may soften the blow."
+    },
+    {
+      "ticker": "XOM",
+      "id": "d5742305-0cc9-33c3-b9bc-30f0ad45c2c6",
+      "pubDate": "2026-12-07T11:08:02Z",
+      "title": "Oil Fell 21%, Exxon Stock 9%. What's Priced In?",
+      "summary": "Today's big story: Broadcom Stock At $317 Before Its Wednesday Report."
+    },
+    {
+      "ticker": "XOM",
+      "id": "1eb4d582-32f4-3b65-aa2d-72801cde1c87",
+      "pubDate": "2026-12-06T17:00:52Z",
+      "title": "How Retirees Can Turn $250,000 Into Passive Income With These 4 Dividend Stocks",
+      "summary": "When the paycheck stops, selling shares in a downturn can quietly shrink a nest egg for good. Four dividend payers across healthcare, energy, utilities and real estate offer another path, but one thing matters more than yield."
+    },
+    {
+      "ticker": "XOM",
+      "id": "f0d19d3c-0e30-39e0-a506-4a08757bfecd",
+      "pubDate": "2026-12-05T16:51:21Z",
+      "title": "How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends?",
+      "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes 1,686 shares of Chevron, 2,804 shares of ExxonMobil or 5,406 shares of National Fuel Gas. Chevron\u2019s higher yield makes it the cheapest route, at about $358,000, against about $455,100 for ExxonMobil."
+    },
+    {
+      "ticker": "XOM",
+      "id": "422c0d05-3ef8-332f-baf4-b876aa722710",
+      "pubDate": "2026-12-05T14:44:48Z",
+      "title": "Skip the Stock Picking: $90,000 Across These 3 Dividend ETFs Pays More Than $2,500 a Year",
+      "summary": "Three low-fee dividend funds promise to handle the stock screening for you, but each one hides a different risk, from bank exposure to oil dependence to a stock split that scrambles payout history. Which trio fits an income portfolio?"
+    },
+    {
+      "ticker": "XOM",
+      "id": "19e38f8b-0447-3f46-b10d-6e7de2378bd3",
+      "pubDate": "2026-12-05T14:17:43Z",
+      "title": "Want $3,700 In Passive Income? Invest $25,000 In Each of These 4 Global Oil Stocks",
+      "summary": "Crude just tumbled nearly 20% in a month, yet one oil major with a battered dividend history still offers the richest payout of the group. Which of these four giants pays best, and what risk comes with it?"
+    },
+    {
+      "ticker": "XOM",
+      "id": "088f145d-1339-3e3f-8d44-107842dd9491",
+      "pubDate": "2026-12-05T11:51:02Z",
+      "title": "2 Oil Giants, 2 Different Bets Heading Into 2027. Which One Should You Buy?",
+      "summary": "Chevron and ExxonMobil Holdings are looking at growth in different ways."
+    },
+    {
+      "ticker": "XOM",
+      "id": "a2c7161f-8335-35b1-a9ac-d8e047582fb6",
+      "pubDate": "2026-12-04T14:13:00Z",
+      "title": "XOM's Strong Balance Sheet Offers a Cushion Against Oil Volatility",
+      "summary": "ExxonMobil's low debt levels and strong balance sheet provide a cushion against oil price volatility while supporting acquisitions and shareholder returns."
+    },
+    {
+      "ticker": "XOM",
+      "id": "4ffc4f5f-d38f-39e9-8940-71a5dfe189bc",
+      "pubDate": "2026-12-04T13:42:00Z",
+      "title": "EOG Resources Looks Undervalued: Should Investors Buy or Wait?",
+      "summary": "EOG trades at a steep industry discount, backed by strong oil prices, low debt and steady dividends, but its natural gas expansion warrants investor caution."
+    },
+    {
+      "ticker": "XOM",
+      "id": "e8b4176f-97d5-3bab-becf-991d280c7c72",
+      "pubDate": "2026-12-04T12:43:00Z",
+      "title": "Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027?",
+      "summary": "CVX's 39.4% YTD rally faces a test in 2027 as upstream expansion and cost efficiencies clash with commodity volatility and refining margin risks."
+    },
+    {
+      "ticker": "WMT",
+      "id": "69e0a001-8d48-3153-8ef3-213b0a4174c1",
+      "pubDate": "2026-12-07T20:34:00Z",
+      "title": "Squishies, Pok\u00e9mon Cards Top Christmas Lists. These Retailers Benefit.",
+      "summary": "Walmart and Amazon were the top places consumers purchased trading cards over the past year."
+    },
+    {
+      "ticker": "WMT",
+      "id": "97f967c4-a5b7-346a-91f4-b4e0ceb0532e",
+      "pubDate": "2026-12-07T19:09:00Z",
+      "title": "DoorDash\u2019s Instacart Deal Faces Antitrust Hurdles. That Might Not Be Bad for the Stock.",
+      "summary": "Four senators have urged the Justice Department to scrutinize DoorDash\u2019s proposed acquisition of Instacart parent Maplebear. But there might be positives for shareholders."
+    },
+    {
+      "ticker": "WMT",
+      "id": "993a28c9-c5ed-3c00-bd76-385e4590e7d0",
+      "pubDate": "2026-12-07T18:39:09Z",
+      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again \u2014 this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027."
+    },
+    {
+      "ticker": "WMT",
+      "id": "a9b01357-2746-3a5c-b2de-758a9fe35cb5",
+      "pubDate": "2026-12-07T16:59:27Z",
+      "title": "AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
+      "summary": "Consumer staples are crushing tech as the AI trade unwinds, just like 2000. One number shows whether the run can last."
+    },
+    {
+      "ticker": "WMT",
+      "id": "27f900c0-47cf-353e-817b-ae2ffc61db16",
+      "pubDate": "2026-12-07T16:00:00Z",
+      "title": "Cheerios goes from box to bottle with cereal protein shakes",
+      "summary": "General Mills is expanding formats for the popular brand as its protein cereal lineup generates nearly $200 million in retail sales."
+    },
+    {
+      "ticker": "WMT",
+      "id": "63991cb9-73a7-3e04-9053-a793970de1f9",
+      "pubDate": "2026-12-07T15:25:00Z",
+      "title": "Dollar General's Value Valley Comps Rise Over 12% as Value Resonates",
+      "summary": "Dollar General's Value Valley comps surge more than 12% as shoppers embrace $1 products, prompting the retailer to expand its affordable seasonal assortment."
+    },
+    {
+      "ticker": "WMT",
+      "id": "e06df328-3274-3b06-b56f-835a44ad6a70",
+      "pubDate": "2026-12-07T15:18:00Z",
+      "title": "Costco's Q1 Comparable Sales Improve 11% as Demand Gains Strength",
+      "summary": "Costco's Q1 comparable sales jump 11%, fueled by broad-based geographic growth and surging digital demand, but its premium valuation warrants caution."
+    },
+    {
+      "ticker": "WMT",
+      "id": "f9424503-21af-3218-92b8-26dbb6c8d29d",
+      "pubDate": "2026-12-07T13:46:00Z",
+      "title": "Can Walmart Sustain Its Strong E-commerce Growth in Fiscal 2028?",
+      "summary": "Walmart's e-commerce growth gains momentum as faster deliveries, marketplace expansion and AI-powered shopping drive customer engagement ahead of fiscal 2028."
+    },
+    {
+      "ticker": "WMT",
+      "id": "f6c03c15-61cf-3f2c-a50c-ed9a8fd56dfb",
+      "pubDate": "2026-12-07T13:19:24Z",
+      "title": "Grid Fears Are Filling Costco Carts, but Will the Demand Stick?",
+      "summary": "Generators, bottled water, and canned goods are vanishing from Costco shelves as blackout fears spread. Behind the panic sits a quieter question about what happens after the pantries are full, and one number that could reveal whether these shoppers stay."
+    },
+    {
+      "ticker": "WMT",
+      "id": "a356fcce-00ed-3a3a-96af-100374a791b7",
+      "pubDate": "2026-12-07T13:00:05Z",
+      "title": "Walmart Inc. (WMT) is Attracting Investor Attention: Here is What You Should Know",
+      "summary": "Walmart (WMT) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects."
+    },
+    {
+      "ticker": "INTC",
+      "id": "a6ac79df-deab-413d-a2f6-38e1869858b2",
+      "pubDate": "2026-12-07T16:20:29Z",
+      "title": "Ex-Intel CEO learned after resignation that leaders need 'time to reflect'",
+      "summary": "Brian Krzanich, the former CEO of Intel (INTC), joins Yahoo Finance Executive Editor Brian Sozzi to discuss how he grew as a leader after resigning from the top post over a relationship with a subordinate and the situation with Nvidia (NVDA) CEO Jensen Huang."
+    },
+    {
+      "ticker": "INTC",
+      "id": "e5eb9885-1e7a-4a4c-a1a1-8833cae3fa43",
+      "pubDate": "2026-12-07T16:04:50Z",
+      "title": "Former Intel CEO Brian Krzanich has a message for Nvidia's Jensen Huang after his own scandal",
+      "summary": "Some helpful advice to Jensen Huang from a top tech exec that has been there."
+    },
+    {
+      "ticker": "INTC",
+      "id": "a0d90831-54ab-3eea-ad03-81251eee65c6",
+      "pubDate": "2026-12-07T20:53:02Z",
+      "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
+      "summary": "Intel shares briefly topped their 2000 dot-com bubble high in June before tumbling back to earth this autumn. Find out whether or not the chip veteran's 2028 manufacturing turnaround makes today's lower valuation a buying opportunity."
+    },
+    {
+      "ticker": "INTC",
+      "id": "8c66886f-1a20-35b2-842a-40ad7c31bcf1",
+      "pubDate": "2026-12-07T20:13:22Z",
+      "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027",
+      "summary": "On December 1, World Semiconductor Trade Statistics projected that global chip sales would grow 44.1% in 2027 to approximately $2.6 trillion. Memory and logic chips are expected to lead that expansion as spending on AI infrastructure continues to support demand for processors, storage and faster connections between servers. That upbeat forecast follows a sharp selloff [\u2026]"
+    },
+    {
+      "ticker": "INTC",
+      "id": "fc292749-b0e9-3583-89d6-f17e1520f257",
+      "pubDate": "2026-12-07T19:17:57Z",
+      "title": "It\u2019s Another Ugly Day for Chip and Cloud Computing Stocks",
+      "summary": "The \u201cpicks-and-shovels\u201d of the AI trade have taken a beating recently, and semiconductors, server manufacturers, and other stocks tied to the AI buildout are leading indexes lower again on Monday."
+    },
+    {
+      "ticker": "INTC",
+      "id": "d6c2f050-b812-3cfe-bf55-de6a3324efb4",
+      "pubDate": "2026-12-07T17:39:01Z",
+      "title": "Intel Stocks Fall 5.32% as AI Selloff Outweighs 78% Data Center Growth",
+      "summary": "Intel extends Friday's 7.29% slide even as its data center and AI unit grew 78% last quarter."
+    },
+    {
+      "ticker": "INTC",
+      "id": "29831a8e-60b4-3bf3-a14d-7fb1b9bebc25",
+      "pubDate": "2026-12-07T17:36:52Z",
+      "title": "Why Is Cerebras Stock Falling?",
+      "summary": "Cerebras Systems stock fell 17.7% on Friday, December 4, 2026. The S&P 500 lost 1.5% that day. The company put out no earnings report or material SEC filing around the move. The drop came amid reports that OpenAI, the maker of ChatGPT, is missing internal revenue targets, and Cerebras fell along with other chip stocks. That matters for holders because OpenAI sits at the center of what Cerebras expects to earn."
+    },
+    {
+      "ticker": "INTC",
+      "id": "b7f27e14-feb0-3cda-bd79-782115288313",
+      "pubDate": "2026-12-07T16:33:00Z",
+      "title": "Elon Musk quietly lines up Intel as Tesla's chip backup plan",
+      "summary": "Tesla\u2019s in-house AI chip plans are slipping, with Intel reportedly stepping in. Mass production may still be 20 months away, based on current timelines."
+    },
+    {
+      "ticker": "PLTR",
+      "id": "527c2a2d-4fb3-318e-8fb8-d746168c16d6",
+      "pubDate": "2026-12-07T22:36:22Z",
+      "title": "Ukraine\u2019s MDP seeks $1bn funding round with Palantir as potential lead investor",
+      "summary": "Ukrainian defence technology startup Mission Defense Partners (MDP) is negotiating a $1bn funding round that could value the company at more than $5bn, with US technology group Palantir potentially leading the investment, reported Ukraine Business News, citing Forbes. Palantir could contribute more than $100mn, with MDP seeking the remaining capital from other investors, according to the report."
+    },
+    {
+      "ticker": "PLTR",
+      "id": "d8358dfb-43de-328f-b723-64aa15ad5a6b",
+      "pubDate": "2026-12-07T21:30:02Z",
+      "title": "CrowdStrike vs. Palantir: Which Stock Is the Better Buy for 2027?",
+      "summary": "CrowdStrike has surged, and Palantir has stalled, but valuation points to a different winner for 2027."
+    },
+    {
+      "ticker": "PLTR",
+      "id": "02a9fb67-3ee7-32e0-9c81-8c60eb347d45",
+      "pubDate": "2026-12-07T21:24:56Z",
+      "title": "Cybersecurity vs quantum computing: which sector offers better value",
+      "summary": "Investing.com -- Cybersecurity offers better value. Neither sector is cheap, though. Cyber has real earnings and cash flow behind its multiples. Quantum is priced on promise. Fair-value models flag most names here as overvalued, so this is \"less stretched\", not \"bargain\"."
+    },
+    {
+      "ticker": "PLTR",
+      "id": "5f6479ab-4514-30b9-b376-7c96cd6b6af4",
+      "pubDate": "2026-12-07T21:00:00Z",
+      "title": "Snowflake Stock (SNOW) Could Prove the AI Skeptics Wrong Again",
+      "summary": "Snowflake (SNOW) stock could prove the AI skeptics wrong again, as artificial intelligence (AI) emerges as a growth driver rather than a threat to its business. Earlier this year, investors feared that AI would undermine its growth prospects, as it would for many enterprise software companies. It turns out AI might be one of the best things to happen to Snowflake\u2019s business. The cloud-based data platform\u2019s third-quarter results reinforced this turnaround. Product revenue growth accelerated to 45"
+    },
+    {
+      "ticker": "PLTR",
+      "id": "1cacbc30-1807-3914-8425-6ef48fd61116",
+      "pubDate": "2026-12-07T18:42:22Z",
+      "title": "Cathie Wood Is Selling Cloudflare, Amazon and Shopify and Buying Coinbase",
+      "summary": "Cloudflare hit a record close while ARK kept unloading shares into the rally, and one price level could decide whether that selling looks brilliant or premature. The Fed meeting next week may settle it."
+    },
+    {
+      "ticker": "PLTR",
+      "id": "f002042c-9905-308b-8c36-ac14eff998c2",
+      "pubDate": "2026-12-07T14:23:18Z",
+      "title": "Cathie Wood Exits BYD Entirely After Selling Nearly 500,000 Shares in November",
+      "summary": "Cathie Wood Dumps Her Last BYD Shares as ARK Makes Another Big Portfolio Shift"
+    },
+    {
+      "ticker": "PLTR",
+      "id": "2916cf00-a67f-3387-a256-2232d9b0dc7a",
+      "pubDate": "2026-12-07T14:21:10Z",
+      "title": "Cathie Wood Dumps Palantir Stock -- But Won't Let Go of $438 Million Stake",
+      "summary": "Cathie Wood's ARK Sells Millions in Palantir Stock Despite Holding a $488 Million Stake"
+    },
+    {
+      "ticker": "PLTR",
+      "id": "921062de-5752-3ec3-914a-b810affce9b4",
+      "pubDate": "2026-12-07T14:19:02Z",
+      "title": "C3.ai Stock Crashes After Pulling Its Guidance, and Its Problems Don't End There",
+      "summary": "The tech company has changed its business model, and there are even more questions about its future than there were before."
+    },
+    {
+      "ticker": "PLTR",
+      "id": "0938946a-b26d-3bf4-b9ef-f4cad1a63cc9",
+      "pubDate": "2026-12-07T13:40:23Z",
+      "title": "Stanley Druckenmiller, Cathie Wood and Another Famous Investor Own Palantir. Here\u2019s Who Bought Recently",
+      "summary": "Key TakeawaysStanley Druckenmiller\u2019s family office opened a new Palantir (PLTR:NASDAQ) stake in Q3. Of the three famous investors who hold the stock, he was the only one buying."
+    },
+    {
+      "ticker": "PLTR",
+      "id": "6a067143-ac39-3745-a769-d84e8180f888",
+      "pubDate": "2026-12-07T12:09:26Z",
+      "title": "Global arms industry revenues reach record high, with military AI companies growing fastest",
+      "summary": "STOCKHOLM, Sweden (AP) \u2014 The world\u2019s biggest weapons-producing companies saw a 7.7% increase in revenue from sales of arms and military services last year, reflecting surging demand since Russia's full-scale invasion of Ukraine in 2022, according to a report released Monday."
+    }
+  ]
+}
